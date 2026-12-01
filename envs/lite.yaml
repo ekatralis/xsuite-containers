@@ -8,5 +8,5 @@ dependencies:
   - pip
   - setuptools
   - pip:
-      - xsuite==0.69.3
+      - xsuite==0.69.4
       - xwakes
