@@ -184,3 +184,6 @@ RUN set -eux; \
 
 ENV CONDA_PREFIX=$ENV_PREFIX \
     CONDA_DEFAULT_ENV=$ENV_PREFIX
+
+# Bandaid fix for clfft compilation errors
+ENV AMD_OCL_BUILD_OPTIONS_APPEND="-Wf,-Wno-error=incompatible-pointer-types"
